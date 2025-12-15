@@ -41,7 +41,6 @@ class TDCOnlineController extends Controller
             ], 200);
     }
 
-
     public function startExam(){
         $user = Auth::user();
 
